@@ -24,7 +24,7 @@
         <quarkus.version>4.0.1</quarkus.version>
         <lombok.version>1.18.48</lombok.version>
         <assertj.version>3.27.7</assertj.version>
-        <awaitility.version>4.3.0</awaitility.version>
+        <awaitility.version>4.4.0</awaitility.version>
 
         <skipITs>true</skipITs>
     </properties>
