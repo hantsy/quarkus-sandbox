@@ -20,7 +20,7 @@
 
         <!-- Quarkus BOM -->
         <quarkus.version>4.0.2.1</quarkus.version>
-        <wiremock.version>3.13.2</wiremock.version>
+        <wiremock.version>3.13.3</wiremock.version>
         <assertj.version>3.27.7</assertj.version>
 
         <skipITs>true</skipITs>
